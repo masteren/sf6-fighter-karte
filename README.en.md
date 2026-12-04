@@ -40,6 +40,7 @@ py app.py
 
 Open <http://localhost:5005> in your browser.
 
+- `py` is the Windows Python launcher; on macOS / Linux use `python3` instead.
 - `fighters.db` is created automatically (not tracked by Git).
 - To rebuild the data, run `py init_db.py` again.
 

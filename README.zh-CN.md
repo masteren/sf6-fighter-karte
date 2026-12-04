@@ -39,6 +39,7 @@ py app.py
 
 在浏览器打开 <http://localhost:5005>。
 
+- `py` 是 Windows 的 Python 启动器，macOS / Linux 上请换成 `python3`。
 - `fighters.db` 会自动生成（不纳入 Git 管理）。
 - 想重建数据时，再执行一次 `py init_db.py`。
 

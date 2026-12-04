@@ -41,6 +41,7 @@ py app.py
 
 ブラウザで <http://localhost:5005> を開く。
 
+- `py` は Windows の Python ランチャー。macOS / Linux では `python3` に読み替える。
 - `fighters.db` は自動生成される（Git 管理外）。
 - データを作り直したいときは `py init_db.py` をもう一度実行する。
 
